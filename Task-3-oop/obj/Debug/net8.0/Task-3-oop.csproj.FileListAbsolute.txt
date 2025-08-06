@@ -1,0 +1,14 @@
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\bin\Debug\net8.0\Task-3-oop.exe
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\bin\Debug\net8.0\Task-3-oop.deps.json
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\bin\Debug\net8.0\Task-3-oop.runtimeconfig.json
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\bin\Debug\net8.0\Task-3-oop.dll
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\bin\Debug\net8.0\Task-3-oop.pdb
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\Task-3-oop.GeneratedMSBuildEditorConfig.editorconfig
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\Task-3-oop.AssemblyInfoInputs.cache
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\Task-3-oop.AssemblyInfo.cs
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\Task-3-oop.csproj.CoreCompileInputs.cache
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\Task-3-oop.dll
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\refint\Task-3-oop.dll
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\Task-3-oop.pdb
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\Task-3-oop.genruntimeconfig.cache
+I:\vs projects c#\project-2\Task-3-oop\Task-3-oop\obj\Debug\net8.0\ref\Task-3-oop.dll
